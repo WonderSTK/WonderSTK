@@ -47,6 +47,16 @@ const mehul = {
 - **Also:** AI code evaluation engineering with **Alignerr** and **AfterQuery**.
 - **Before and alongside:** 3+ years shipping products for startups and clients in the US, Italy and Singapore ([Proof of Skill](https://proofofskill.org), Naga Soft Labs, freelance).
 
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clapper%20Board.png" width="30" alt="" /> The 21-second version
+
+<p align="center">
+  <a href="https://www.wonderstk.com">
+    <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/reel.gif" width="440" alt="Motion reel: I write the code frontier models can't. Adversarial problems, benchmarks and code review; writer to reviewer to auditor across 15+ Mercor contracts; the stack I ship with." />
+  </a>
+  <br />
+  <sub>Written in React and rendered with <a href="https://www.remotion.dev">Remotion</a>. Full quality on <a href="https://www.wonderstk.com">wonderstk.com</a>.</sub>
+</p>
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="" /> What I do
 
 <table>
