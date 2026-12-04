@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="40" viewBox="0 0 1280 40" aria-hidden="true">
+  <style>
+    .line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s cubic-bezier(.65,0,.35,1) .2s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.line{animation:none;stroke-dashoffset:0}.spark{display:none}}
+  </style>
+  <defs>
+    <linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#f97316" stop-opacity="0"/><stop offset=".2" stop-color="#f97316" stop-opacity=".75"/><stop offset=".8" stop-color="#f97316" stop-opacity=".75"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></linearGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".35" stop-color="#fb923c" stop-opacity=".9"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path class="line" pathLength="1" d="M40 22 C 180 8, 300 34, 440 20 S 700 6, 840 21 S 1100 34, 1240 18" fill="none" stroke="url(#fadeL)" stroke-width="2" stroke-linecap="round"/>
+  <circle class="spark" r="9" fill="url(#spark)" opacity="0">
+    <animateMotion dur="5s" begin="2s" repeatCount="indefinite" path="M40 22 C 180 8, 300 34, 440 20 S 700 6, 840 21 S 1100 34, 1240 18" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="5s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,9 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7c2d12,50:ea580c,100:fb923c&text=Mehul%20Kumar&fontColor=ffffff&fontSize=68&fontAlignY=34&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20Code%20Evaluation&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Mehul Kumar · Full-Stack Software Engineer · AI Code Evaluation" />
+<a href="https://www.wonderstk.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-light.svg" />
+    <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-dark.svg" width="100%" alt="Mehul Kumar, full-stack software engineer. I write the code frontier models can't." />
+  </picture>
+</a>
 
 <a href="https://www.wonderstk.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=760&height=48&lines=I+write+the+code+frontier+models+can%27t.;15%2B+Mercor+contracts+%C2%B7+Reviewer+%26+Auditor;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+Solidity;Full-stack+products%2C+shipped+end+to+end." alt="I write the code frontier models can't." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=760&height=44&lines=Engineering+the+problems+frontier+models+fail.;Reviewer+%E2%86%92+Auditor+across+15%2B+Mercor+contracts;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+Rust;Open+to+full-stack+%26+AI+engineering+roles." alt="Engineering the problems frontier models fail." />
 </a>
 
 <p>
@@ -18,6 +24,8 @@
 <img src="https://komarev.com/ghpvc/?username=WonderSTK&label=profile%20views&color=f97316&style=flat-square" alt="Profile views" />
 
 </div>
+
+<p align="center"><img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/divider.svg" width="100%" alt="" /></p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt="" /> Hi, I'm Mehul
 
@@ -64,6 +72,8 @@ const mehul = {
   </tr>
 </table>
 
+<p align="center"><img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/divider.svg" width="100%" alt="" /></p>
+
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="30" alt="" /> Open source
 
 | Project | Contribution | Area |
@@ -80,6 +90,8 @@ const mehul = {
 | [EtherGuild](https://github.com/WonderSTK/EtherGuild) | Decentralized freelancing with smart-contract escrow and on-chain reputation | React, TypeScript, Solidity, Hardhat, Wagmi |
 | [Formify AI](https://github.com/WonderSTK/Formify_AI) | Describe a form, get the fields; share links, collect and export responses | Next.js, PostgreSQL, Drizzle, NextAuth |
 | [CRM Dashboard](https://github.com/WonderSTK/admin_dashboard) | Role-based CRM with live charts and a real-time Kanban board | React, TypeScript, GraphQL, Refine |
+
+<p align="center"><img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/divider.svg" width="100%" alt="" /></p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="30" alt="" /> Tech stack
 
@@ -124,6 +136,8 @@ const mehul = {
 </picture>
 
 </div>
+
+<p align="center"><img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/divider.svg" width="100%" alt="" /></p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="30" alt="" /> Off the clock
 
