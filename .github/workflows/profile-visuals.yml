@@ -1,0 +1,58 @@
+name: Profile visuals
+
+# Regenerates the 3D contribution chart and the contribution snake used in README.md.
+# Each job publishes its SVGs to its own branch so main stays clean.
+on:
+  schedule:
+    - cron: "0 18 * * *" # daily, 23:30 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: true
+
+jobs:
+  contrib-3d:
+    name: 3D contribution chart
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: conf/github-profile-3d-contrib.json
+      - name: Publish to output-3d-contrib branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output-3d-contrib
+          build_dir: profile-3d-contrib
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  snake:
+    name: Contribution snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#ea580c&color_dots=#ebedf0,#fed7aa,#fdba74,#f97316,#c2410c
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f97316&color_dots=#161b22,#7c2d12,#c2410c,#ea580c,#fb923c
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

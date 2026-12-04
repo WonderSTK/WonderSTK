@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "3d-dark.svg",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#f97316",
+    "weakColor": "#8b949e",
+    "radarColor": "#f97316",
+    "growingAnimation": true,
+    "contribColors": ["#161b22", "#7c2d12", "#c2410c", "#ea580c", "#fb923c"]
+  },
+  {
+    "type": "normal",
+    "fileName": "3d-light.svg",
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#1f2328",
+    "strongColor": "#c2410c",
+    "weakColor": "#656d76",
+    "radarColor": "#ea580c",
+    "growingAnimation": true,
+    "contribColors": ["#ebedf0", "#fed7aa", "#fdba74", "#f97316", "#c2410c"]
+  }
+]
