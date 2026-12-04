@@ -129,9 +129,9 @@ const mehul = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github_dark" width="100%" alt="WonderSTK contributions over the last year" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output-3d-contrib/3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output-3d-contrib/3d-light.svg" />
+  <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output-3d-contrib/3d-dark.svg" width="100%" alt="WonderSTK contributions over the last year as a 3D calendar" />
 </picture>
 
 <picture>
@@ -143,6 +143,12 @@ const mehul = {
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github_dark&utcOffset=5.5" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github&utcOffset=5.5" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github_dark&utcOffset=5.5" width="49%" alt="When WonderSTK commits (IST)" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/output/snake-dark.svg" width="100%" alt="A snake eating WonderSTK's contribution graph" />
 </picture>
 
 </div>
