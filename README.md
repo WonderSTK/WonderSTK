@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,45:7c2d12,100:f97316&text=Mehul%20Kumar&fontColor=ffffff&fontSize=68&fontAlignY=34&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20Code%20Evaluation&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Mehul Kumar · Full-Stack Software Engineer · AI Code Evaluation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7c2d12,50:ea580c,100:fb923c&text=Mehul%20Kumar&fontColor=ffffff&fontSize=68&fontAlignY=34&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20Code%20Evaluation&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Mehul Kumar · Full-Stack Software Engineer · AI Code Evaluation" />
 
 <a href="https://www.wonderstk.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=720&height=48&lines=I+write+the+code+frontier+models+can%27t.;15%2B+contracts+at+Mercor+%C2%B7+Writer+%E2%86%92+Reviewer+%E2%86%92+Auditor;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+Solidity;Full-stack+products%2C+shipped+end+to+end." alt="I write the code frontier models can't." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=760&height=48&lines=I+write+the+code+frontier+models+can%27t.;15%2B+Mercor+contracts+%C2%B7+Reviewer+%26+Auditor;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+Solidity;Full-stack+products%2C+shipped+end+to+end." alt="I write the code frontier models can't." />
 </a>
 
 <p>
@@ -113,9 +113,14 @@ const mehul = {
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=FFFFFF&ring=EA580C&fire=EA580C&currStreakLabel=C2410C&currStreakNum=1F2328&sideNums=1F2328&sideLabels=656D76&dates=656D76&stroke=D0D7DE" />
-  <img src="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" width="100%" alt="GitHub streak stats for WonderSTK" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WonderSTK&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WonderSTK&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WonderSTK&theme=github_dark" width="49%" alt="WonderSTK GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github_dark&utcOffset=5.5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github&utcOffset=5.5" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=WonderSTK&theme=github_dark&utcOffset=5.5" width="49%" alt="When WonderSTK commits (IST)" />
 </picture>
 
 </div>
@@ -136,4 +141,4 @@ const mehul = {
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:f97316,55:7c2d12,100:0d1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:fb923c,50:ea580c,100:7c2d12" width="100%" alt="" />
