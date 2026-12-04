@@ -1,21 +1,78 @@
-<h2>Hi, I'm Mehul</h2>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,45:7c2d12,100:f97316&text=Mehul%20Kumar&fontColor=ffffff&fontSize=68&fontAlignY=34&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20Code%20Evaluation&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Mehul Kumar · Full-Stack Software Engineer · AI Code Evaluation" />
+
+<a href="https://www.wonderstk.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=720&height=48&lines=I+write+the+code+frontier+models+can%27t.;15%2B+contracts+at+Mercor+%C2%B7+Writer+%E2%86%92+Reviewer+%E2%86%92+Auditor;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+Solidity;Full-stack+products%2C+shipped+end+to+end." alt="I write the code frontier models can't." />
+</a>
+
+<p>
+  <a href="https://www.wonderstk.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=F97316" alt="Portfolio" /></a>
+  <a href="https://www.wonderstk.com/Mehul_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-0d1117?style=for-the-badge&logo=readdotcv&logoColor=F97316" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/mehul-kumar-19209b203/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y5NzMxNiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
+  <a href="https://x.com/im_mehulk"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=F97316" alt="X" /></a>
+  <a href="mailto:mehulparmar9694@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=F97316" alt="Email" /></a>
+  <a href="https://cal.com/wonderstk/15min"><img src="https://img.shields.io/badge/Book%20a%20call-0d1117?style=for-the-badge&logo=googlecalendar&logoColor=F97316" alt="Book a call" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=WonderSTK&label=profile%20views&color=f97316&style=flat-square" alt="Profile views" />
+
+</div>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt="" /> Hi, I'm Mehul
 
 **Full-stack software engineer.** I build production web, backend and Web3 systems, and I engineer the hard coding problems that frontier AI models fail.
 
-- **Now:** 15+ contracts at **Mercor** on adversarial coding problems, benchmarks and deep code review for frontier models. Promoted **writer → reviewer → auditor**, so today I'm the final quality gate before work ships.
-- **Also:** AI code evaluation engineering with **Alignerr** and **AfterQuery**: reference implementations on large codebases, verifying test suites, agent-run analysis.
-- **Before and alongside:** 3+ years shipping products for startups and clients in the US, Italy and Singapore ([Proof of Skill](https://proofofskill.org), Naga Soft Labs, freelance).
-- **I review code in:** TypeScript, Python, Rust and Solidity.
+```ts
+const mehul = {
+  role:    "Full-Stack Software Engineer",
+  now:     "AI code evaluation @ Mercor · Reviewer & Auditor (15+ contracts)",
+  also:    ["Alignerr", "AfterQuery"],
+  writes:  ["TypeScript", "Python", "Rust", "Solidity"],
+  ships:   ["React", "Next.js", "Node.js", "PostgreSQL", "Redis", "AWS"],
+  base:    "Jaipur, India · open to remote",
+  offline: { watching: "cinema", playing: "PS5 · wonderstk_07" },
+};
+```
 
-### Open source
+- **Now:** 15+ contracts at **Mercor**, promoted **writer → reviewer → auditor**. Today I'm the final quality gate before work ships.
+- **Also:** AI code evaluation engineering with **Alignerr** and **AfterQuery**.
+- **Before and alongside:** 3+ years shipping products for startups and clients in the US, Italy and Singapore ([Proof of Skill](https://proofofskill.org), Naga Soft Labs, freelance).
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="" /> What I do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚔️ Adversarial problem engineering</h3>
+      Real tasks in real repositories that frontier models fail, each with a spec, a reference implementation and a test suite that proves it.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📏 Benchmark engineering</h3>
+      Compact coding benchmarks with deterministic tests and no shortcut solutions, so every task carries real signal.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Deep code review</h3>
+      Ground-truth fixes on large open-source codebases and line-by-line review of AI-written diffs in TypeScript, Python, Rust and Solidity.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Quality audit</h3>
+      Specs that are unambiguous, tests that reject plausible-but-wrong code, and model failures that point at a genuine gap.
+    </td>
+  </tr>
+</table>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="30" alt="" /> Open source
 
 | Project | Contribution | Status |
 | --- | --- | --- |
-| [Next.js](https://github.com/vercel/next.js) | [Rust fix in Turbopack: correct `__dirname` / `__filename` in CJS modules](https://github.com/vercel/next.js/pull/86480) | In review |
-| [shadcn/ui](https://github.com/shadcn-ui/ui) | [Refactor the calendar-20 block layout to fix visual discrepancies](https://github.com/shadcn-ui/ui/pull/8855) | In review |
-| [Fumadocs](https://github.com/fuma-nama/fumadocs) | [Add an `idea` type to the Callout component](https://github.com/fuma-nama/fumadocs/pull/2642) | Merged |
+| [Next.js](https://github.com/vercel/next.js) | [Rust fix in Turbopack: correct `__dirname` / `__filename` in CJS modules](https://github.com/vercel/next.js/pull/86480) | 🟡 In review |
+| [shadcn/ui](https://github.com/shadcn-ui/ui) | [Refactor the calendar-20 block layout to fix visual discrepancies](https://github.com/shadcn-ui/ui/pull/8855) | 🟡 In review |
+| [Fumadocs](https://github.com/fuma-nama/fumadocs) | [Add an `idea` type to the Callout component](https://github.com/fuma-nama/fumadocs/pull/2642) | 🟣 Merged |
 
-### Things I've built
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="" /> Things I've built
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -24,14 +81,59 @@
 | [Formify AI](https://github.com/WonderSTK/Formify_AI) | Describe a form, get the fields; share links, collect and export responses | Next.js, PostgreSQL, Drizzle, NextAuth |
 | [CRM Dashboard](https://github.com/WonderSTK/admin_dashboard) | Role-based CRM with live charts and a real-time Kanban board | React, TypeScript, GraphQL, Refine |
 
-### Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="30" alt="" /> Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,solidity,react,nextjs,vue,nodejs,express,postgres,mongodb,redis,prisma,graphql,tailwind,docker,aws,vercel,githubactions,linux,git&perline=11" alt="TypeScript, JavaScript, Python, Rust, Solidity, React, Next.js, Vue, Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, GraphQL, Tailwind, Docker, AWS, Vercel, GitHub Actions, Linux, Git" />
-</p>
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,py,rust,solidity,cpp&theme=dark" alt="TypeScript, JavaScript, Python, Rust, Solidity, C++" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark" alt="React, Next.js, Vue, Tailwind CSS, Redux, Vite" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend &amp; data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb,redis,prisma,supabase&theme=dark" alt="Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis, Prisma, Supabase" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Infra &amp; tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,vercel,githubactions,linux,git&theme=dark" alt="Docker, AWS, Vercel, GitHub Actions, Linux, Git" /></td>
+  </tr>
+</table>
 
-### Find me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="" /> GitHub activity
 
-[wonderstk.com](https://www.wonderstk.com) · [Resume (PDF)](https://www.wonderstk.com/Mehul_Kumar_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mehul-kumar-19209b203/) · [X](https://x.com/im_mehulk) · [Book a call](https://cal.com/wonderstk/15min)
+<div align="center">
 
-<sub>Outside of code: cinema and cricket.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WonderSTK&theme=github_dark" width="100%" alt="WonderSTK contributions over the last year" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=FFFFFF&ring=EA580C&fire=EA580C&currStreakLabel=C2410C&currStreakNum=1F2328&sideNums=1F2328&sideLabels=656D76&dates=656D76&stroke=D0D7DE" />
+  <img src="https://streak-stats.demolab.com?user=WonderSTK&hide_border=true&card_width=720&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" width="100%" alt="GitHub streak stats for WonderSTK" />
+</picture>
+
+</div>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="30" alt="" /> Off the clock
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Cinema</h3>
+      Certified cinephile who can quote every Jake Gyllenhaal movie. There's always a film on the watchlist for after the last commit.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Gaming</h3>
+      Usually on the PS5. Add me and let's play.<br /><br />
+      <img src="https://img.shields.io/badge/PSN-wonderstk__07-0d1117?style=for-the-badge&logo=playstation&logoColor=F97316&labelColor=0d1117&color=1f2937" alt="PSN: wonderstk_07" />
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:f97316,55:7c2d12,100:0d1117" width="100%" alt="" />
