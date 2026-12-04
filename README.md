@@ -66,11 +66,11 @@ const mehul = {
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="30" alt="" /> Open source
 
-| Project | Contribution | Status |
+| Project | Contribution | Area |
 | --- | --- | --- |
-| [Next.js](https://github.com/vercel/next.js) | [Rust fix in Turbopack: correct `__dirname` / `__filename` in CJS modules](https://github.com/vercel/next.js/pull/86480) | 🟡 In review |
-| [shadcn/ui](https://github.com/shadcn-ui/ui) | [Refactor the calendar-20 block layout to fix visual discrepancies](https://github.com/shadcn-ui/ui/pull/8855) | 🟡 In review |
-| [Fumadocs](https://github.com/fuma-nama/fumadocs) | [Add an `idea` type to the Callout component](https://github.com/fuma-nama/fumadocs/pull/2642) | 🟣 Merged |
+| **Next.js** · ⭐ 140k+ | Rust fix in the Turbopack bundler so `__dirname` and `__filename` resolve correctly in CommonJS modules | Rust · Turbopack |
+| **shadcn/ui** · ⭐ 125k+ | Reworked the `calendar-20` block layout to fix visual inconsistencies | React · Tailwind |
+| **Fumadocs** · ⭐ 13k+ | Added an `idea` callout type to the docs framework's Callout component | TypeScript · React |
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="" /> Things I've built
 
