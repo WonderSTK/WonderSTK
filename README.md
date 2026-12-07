@@ -34,7 +34,7 @@
 ```ts
 const mehul = {
   role:    "Software Engineer",
-  now:     "Model Evaluations @ Mercor · Auditor (15+ contracts)",
+  now:     "LLM Evaluation Engineer @ Mercor · Auditor (15+ contracts)",
   also:    ["Alignerr", "AfterQuery"],
   writes:  ["TypeScript", "Python", "Rust", "Solidity"],
   ships:   ["React", "Next.js", "Node.js", "PostgreSQL", "Redis", "AWS"],
@@ -44,7 +44,7 @@ const mehul = {
 ```
 
 - **Now:** 15+ contracts at **Mercor**, promoted **writer → reviewer → auditor**. Today I'm the final quality gate before work ships.
-- **Also:** model evaluation engineering with **Alignerr** and **AfterQuery**.
+- **Also:** LLM evaluation engineering with **Alignerr** and **AfterQuery**.
 - **Before and alongside:** 3+ years shipping products for startups and clients in the US, Italy and Singapore ([Proof of Skill](https://proofofskill.org), Naga Soft Labs, freelance).
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clapper%20Board.png" width="30" alt="" /> The 21-second version
