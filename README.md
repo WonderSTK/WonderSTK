@@ -34,7 +34,7 @@
 ```ts
 const mehul = {
   role:    "Software Engineer",
-  now:     "LLM Evaluation Engineer @ Mercor · Auditor (15+ contracts)",
+  now:     "Software Engineer (LLM Evaluation) @ Mercor · Auditor, 15+ contracts",
   also:    ["Alignerr", "AfterQuery"],
   writes:  ["TypeScript", "Python", "Rust", "Solidity"],
   ships:   ["React", "Next.js", "Node.js", "PostgreSQL", "Redis", "AWS"],
