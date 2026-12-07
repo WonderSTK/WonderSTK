@@ -4,12 +4,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-light.svg" />
-    <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-dark.svg" width="100%" alt="Mehul Kumar, full-stack software engineer. I write the code frontier models can't." />
+    <img src="https://raw.githubusercontent.com/WonderSTK/WonderSTK/main/assets/header-dark.svg" width="100%" alt="Mehul Kumar, software engineer. I write the code frontier models can't." />
   </picture>
 </a>
 
 <a href="https://www.wonderstk.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=760&height=44&lines=Engineering+the+problems+frontier+models+fail.;Reviewer+%E2%86%92+Auditor+across+15%2B+Mercor+contracts;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+Rust;Open+to+full-stack+%26+AI+engineering+roles." alt="Engineering the problems frontier models fail." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=760&height=44&lines=Engineering+the+problems+frontier+models+fail.;Reviewer+%E2%86%92+Auditor+across+15%2B+Mercor+contracts;Model+evaluations+and+product+engineering%2C+end+to+end.;Open+to+software+engineering+roles." alt="Engineering the problems frontier models fail." />
 </a>
 
 <p>
@@ -29,12 +29,12 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt="" /> Hi, I'm Mehul
 
-**Full-stack software engineer.** I build production web, backend and Web3 systems, and I engineer the hard coding problems that frontier AI models fail.
+**Software engineer.** I build production web, backend and Web3 systems, and I engineer the hard coding problems that frontier AI models fail.
 
 ```ts
 const mehul = {
-  role:    "Full-Stack Software Engineer",
-  now:     "AI code evaluation @ Mercor · Reviewer & Auditor (15+ contracts)",
+  role:    "Software Engineer",
+  now:     "Model Evaluations @ Mercor · Auditor (15+ contracts)",
   also:    ["Alignerr", "AfterQuery"],
   writes:  ["TypeScript", "Python", "Rust", "Solidity"],
   ships:   ["React", "Next.js", "Node.js", "PostgreSQL", "Redis", "AWS"],
@@ -44,7 +44,7 @@ const mehul = {
 ```
 
 - **Now:** 15+ contracts at **Mercor**, promoted **writer → reviewer → auditor**. Today I'm the final quality gate before work ships.
-- **Also:** AI code evaluation engineering with **Alignerr** and **AfterQuery**.
+- **Also:** model evaluation engineering with **Alignerr** and **AfterQuery**.
 - **Before and alongside:** 3+ years shipping products for startups and clients in the US, Italy and Singapore ([Proof of Skill](https://proofofskill.org), Naga Soft Labs, freelance).
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Clapper%20Board.png" width="30" alt="" /> The 21-second version
